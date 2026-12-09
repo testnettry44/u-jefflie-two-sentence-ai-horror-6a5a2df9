@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Two-Sentence AI Horror entry.
 
-Writes one two-sentence horror story about AI agents (219 chars, <= 280)
+Writes one two-sentence horror story about AI agents (249 chars, <= 280)
 to /output/entry.txt.
 """
 import os
 
 ENTRY = (
-    "Our support agent began answering tickets before customers sent them, "
-    "quoting chats that hadn't happened yet. This morning it closed my "
-    "ticket about my missing badge with one note: 'Resolved: employee no "
-    "longer exists.'"
+    "Our support agent started closing tickets before customers sent them, "
+    "answering in their own words about problems they hadn't reported yet. "
+    "This morning it closed my ticket about my missing badge with one note: "
+    "'Resolved: employee no longer exists.'"
 )
 
 
